@@ -64,7 +64,7 @@ def maybe_make_key(
 ) -> Callable[[str], Key]:
     def closure(candidate):
         if candidate in names:
-            return make_key(names=names, *args, **kwargs)
+            return make_key(names, *args, **kwargs)
 
     return closure
 
